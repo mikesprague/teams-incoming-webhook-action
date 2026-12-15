@@ -56,7 +56,7 @@
   "devDependencies": {
     "@octokit/types": "19.0.0",
     "@types/node": "26.6.12",
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/ui": "5.1.2",
     "bun": "1.4.5",
