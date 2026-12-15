@@ -13,7 +13,7 @@
         "@octokit/types": "19.0.0",
         "@types/node": "26.6.12",
         "@typescript/native": "npm:typescript@7.0.2",
-        "@vercel/ncc": "0.45.0",
+        "@vercel/ncc": "0.45.1",
         "@vitest/coverage-v8": "5.1.2",
         "@vitest/ui": "5.1.2",
         "bun": "1.4.5",
@@ -300,7 +300,7 @@
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.0.2", "", { "os": "win32", "cpu": "x64" }, "sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g=="],
 
-    "@vercel/ncc": ["@vercel/ncc@0.45.0", "", { "bin": { "ncc": "dist/ncc/cli.js" } }, "sha512-8zPi1yO2mHpoKTD+e+Bf0ZT3e+sWHSOyGapm9s7b5R0gxJi3CiFTqmeQiMEyu6ejrz2s09M8JkEoUaTWjBJPQQ=="],
+    "@vercel/ncc": ["@vercel/ncc@0.45.1", "", { "bin": { "ncc": "dist/ncc/cli.js" } }, "sha512-hLLY3cTTbbTWDp2s358gihg7ALksYsd+CmwEC1vweK78kL4M30VZg5Uwqw9y0LwZmF0Awtbt/7ZQI54gWja9Ug=="],
 
     "@vitest/coverage-v8": ["@vitest/coverage-v8@5.1.2", "", { "dependencies": { "@bcoe/v8-coverage": "^1.0.2", "@vitest/istanbul-lib-coverage": "^2.1.1", "@vitest/istanbul-lib-report": "^2.1.1", "ast-v8-to-istanbul": "^1.0.8", "magicast": "^0.5.5", "obug": "^3.0.0", "std-env": "^4.3.0", "tinyrainbow": "^3.2.0" }, "peerDependencies": { "@vitest/browser": "5.1.2", "vitest": "5.1.2" }, "optionalPeers": ["@vitest/browser"] }, "sha512-VG0JLv0T4kr1fR6QAfe8PTou+Frc4t0u4j+oKgDH3djJpFawzBfGyX14/z56NXoCTNem3OEphzCJhc4DkE62xQ=="],
 
