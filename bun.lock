@@ -21,7 +21,7 @@
         "commitizen": "6.1.1",
         "conventional-changelog": "8.1.3",
         "conventional-changelog-conventionalcommits": "10.4.3",
-        "cz-git": "1.14.1",
+        "cz-git": "1.14.2",
         "oxfmt": "0.84.0",
         "oxlint": "1.99.0",
         "typedoc": "0.28.20",
@@ -386,7 +386,7 @@
 
     "convert-source-map": ["convert-source-map@2.0.0", "", {}, "sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg=="],
 
-    "cz-git": ["cz-git@1.14.1", "", {}, "sha512-dc6Bg+CeulQoc9gKRl7KZoZ13ayUBvKkLaAyP5TuY7V/rKsZjz6l3KfpAoTr/drvVfKVLcH9asr/wDjGE1NMBg=="],
+    "cz-git": ["cz-git@1.14.2", "", {}, "sha512-5UgsiusR0tOmjY3wtV0FBZUyjhGtr3Kz/z3cvL/75Pi0whAAmvFDVLiGRQVWDdC3XdzLNj2Ze2uycfxaH6yj7g=="],
 
     "dayjs": ["dayjs@1.11.23", "", {}, "sha512-QDTCU0M0MxR3hQfnlDJfwekQiaanm1ubOD231u73WBckQ/fsamwRLiE2GBz6D3a/xF1NgfiDLJjXBa1hYOYTtQ=="],
 
